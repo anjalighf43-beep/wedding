@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destination Weddings | ROYAL DREAMS WEDDING PLANNERS</title>
+  <meta name="description" content="Royal Dreams Wedding Planners — Ultra-luxury Indian wedding planning, couture floral mandaps, and destination celebrations across Jaipur, Udaipur, Goa, and beyond.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/monogram.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  
+  
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="custom-cursor-dot" id="cursorDot"></div>
+  <div class="custom-cursor-ring" id="cursorRing"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="nav-logo" aria-label="Royal Dreams Wedding Planners Home">
+        <span class="nav-logo-mark">RD</span>
+        <span class="nav-logo-text">
+          <span class="nav-logo-title">ROYAL DREAMS</span>
+          <span class="nav-logo-sub">Wedding Planners</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="index.html#storytelling" class="nav-link">Experiences</a>
+          <a href="gallery.html" class="nav-link">Gallery</a>
+          <a href="destinations.html" class="nav-link is-active">Destinations</a>
+          <a href="packages.html" class="nav-link">Packages</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-gold nav-cta magnetic">Plan Your Wedding</a>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="index.html#storytelling">Experiences</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="packages.html">Packages</a>
+      <a href="contact.html">Contact</a>
+      <a href="planner.html" style="color:var(--gold);font-size:1.15rem;margin-top:8px;">Budget Calculator</a>
+      <a href="contact.html" class="btn btn-gold" style="margin-top:12px;">Book Consultation</a>
+  </div>
+
+  <main>
+    
+  <section class="page-banner">
+    <img src="assets/images/destination-udaipur.jpg" alt="Indian Destination Weddings" class="page-banner-bg">
+    <div class="hero-overlay"></div>
+    <div class="container page-banner-inner">
+      <span class="eyebrow" style="justify-content:center;">Iconic Venues</span>
+      <h1 class="display-title">Indian Destination Weddings</h1>
+      <p class="editorial-subtitle" style="margin-top:14px;">Jaipur, Udaipur, Jodhpur, Goa, Kerala, Rishikesh, Jim Corbett & Agra.</p>
+    </div>
+  </section>
+
+  <div class="gold-divider"></div>
+  <section class="section-pad section-elevated" id="destinations">
+    <div class="container">
+      <div class="section-header centered reveal-up">
+        <span class="eyebrow">Iconic Indian Venues</span>
+        <h2 class="display-title">Destination Weddings</h2>
+        <p class="editorial-subtitle" style="margin-top:12px;">
+          From Rajputana palaces and lakeside marble terraces to coastal sunset sanctuaries.
+        </p>
+      </div>
+      <div class="destinations-grid">
+        
+        <article class="dest-card">
+          <div class="dest-media">
+            <img src="assets/images/celebration-grand.jpg" alt="Jaipur Luxury Destination Wedding" loading="lazy">
+          </div>
+          <div class="dest-body">
+            <div>
+              <div style="font-family:var(--font-ui);font-size:0.62rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;">The Pink City of Palaces</div>
+              <h3 class="dest-location">Jaipur</h3>
+              <p class="dest-desc" style="margin-top:8px;">Host regal processions, elephant-framed entrances, and lantern-lit courtyard banquets across centuries-old Rajputana palaces.</p>
+            </div>
+            <div class="dest-meta">
+              <div><strong>Venues:</strong> Heritage Palaces, Fort Courtyards & Royal Lawns</div>
+              <div><strong>Stay:</strong> 120–350 luxury suites & heritage haveli buyouts</div>
+              <div><strong>Budget:</strong> ₹25 Lakh – ₹1.5 Cr+ (Illustrative)</div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-outline btn-sm"
+                data-dest-explore
+                data-dest-name="Jaipur"
+                data-dest-desc="Host regal processions, elephant-framed entrances, and lantern-lit courtyard banquets across centuries-old Rajputana palaces."
+                data-dest-venues="Heritage Palaces, Fort Courtyards & Royal Lawns"
+                data-dest-stay="120–350 luxury suites & heritage haveli buyouts"
+                data-dest-budget="₹25 Lakh – ₹1.5 Cr+ (Illustrative)">
+                Explore Destination
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="dest-card">
+          <div class="dest-media">
+            <img src="assets/images/destination-udaipur.jpg" alt="Udaipur Luxury Destination Wedding" loading="lazy">
+          </div>
+          <div class="dest-body">
+            <div>
+              <div style="font-family:var(--font-ui);font-size:0.62rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;">City of Lakes & Reflections</div>
+              <h3 class="dest-location">Udaipur</h3>
+              <p class="dest-desc" style="margin-top:8px;">Exchange vows beside shimmering Lake Pichola with boat baraats, floating candle mandaps, and illuminated marble terraces.</p>
+            </div>
+            <div class="dest-meta">
+              <div><strong>Venues:</strong> Lakeside Palaces, Island Resorts & Aravalli Estates</div>
+              <div><strong>Stay:</strong> 80–280 lake-view suites with private boat transfers</div>
+              <div><strong>Budget:</strong> ₹35 Lakh – ₹2.5 Cr+ (Illustrative)</div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-outline btn-sm"
+                data-dest-explore
+                data-dest-name="Udaipur"
+                data-dest-desc="Exchange vows beside shimmering Lake Pichola with boat baraats, floating candle mandaps, and illuminated marble terraces."
+                data-dest-venues="Lakeside Palaces, Island Resorts & Aravalli Estates"
+                data-dest-stay="80–280 lake-view suites with private boat transfers"
+                data-dest-budget="₹35 Lakh – ₹2.5 Cr+ (Illustrative)">
+                Explore Destination
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="dest-card">
+          <div class="dest-media">
+            <img src="assets/images/hero-mandap.jpg" alt="Jodhpur Luxury Destination Wedding" loading="lazy">
+          </div>
+          <div class="dest-body">
+            <div>
+              <div style="font-family:var(--font-ui);font-size:0.62rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;">The Royal Sun City</div>
+              <h3 class="dest-location">Jodhpur</h3>
+              <p class="dest-desc" style="margin-top:8px;">Dramatic sandstone fortresses and golden desert sunsets create an unforgettable cinematic canvas for grand multi-day weddings.</p>
+            </div>
+            <div class="dest-meta">
+              <div><strong>Venues:</strong> Sandstone Palaces, Fort Terraces & Desert Camps</div>
+              <div><strong>Stay:</strong> 90–250 royal suites & luxury desert pavilions</div>
+              <div><strong>Budget:</strong> ₹22 Lakh – ₹1.4 Cr+ (Illustrative)</div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-outline btn-sm"
+                data-dest-explore
+                data-dest-name="Jodhpur"
+                data-dest-desc="Dramatic sandstone fortresses and golden desert sunsets create an unforgettable cinematic canvas for grand multi-day weddings."
+                data-dest-venues="Sandstone Palaces, Fort Terraces & Desert Camps"
+                data-dest-stay="90–250 royal suites & luxury desert pavilions"
+                data-dest-budget="₹22 Lakh – ₹1.4 Cr+ (Illustrative)">
+                Explore Destination
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="dest-card">
+          <div class="dest-media">
+            <img src="assets/images/destination-goa.jpg" alt="Goa Luxury Destination Wedding" loading="lazy">
+          </div>
+          <div class="dest-body">
+            <div>
+              <div style="font-family:var(--font-ui);font-size:0.62rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;">Coastal Sunset Sophistication</div>
+              <h3 class="dest-location">Goa</h3>
+              <p class="dest-desc" style="margin-top:8px;">Barefoot-luxury beachfront pheras, tropical floral aisles, sundowner cocktail lounges, and oceanfront reception galas.</p>
+            </div>
+            <div class="dest-meta">
+              <div><strong>Venues:</strong> Private Beach Resorts, Cliffside Villas & Heritage Estates</div>
+              <div><strong>Stay:</strong> 100–300 oceanfront villas & resort suites</div>
+              <div><strong>Budget:</strong> ₹18 Lakh – ₹1.1 Cr+ (Illustrative)</div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-outline btn-sm"
+                data-dest-explore
+                data-dest-name="Goa"
+                data-dest-desc="Barefoot-luxury beachfront pheras, tropical floral aisles, sundowner cocktail lounges, and oceanfront reception galas."
+                data-dest-venues="Private Beach Resorts, Cliffside Villas & Heritage Estates"
+                data-dest-stay="100–300 oceanfront villas & resort suites"
+                data-dest-budget="₹18 Lakh – ₹1.1 Cr+ (Illustrative)">
+                Explore Destination
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="dest-card">
+          <div class="dest-media">
+            <img src="assets/images/haldi-mehndi.jpg" alt="Kerala Luxury Destination Wedding" loading="lazy">
+          </div>
+          <div class="dest-body">
+            <div>
+              <div style="font-family:var(--font-ui);font-size:0.62rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;">Serene Backwater Elegance</div>
+              <h3 class="dest-location">Kerala</h3>
+              <p class="dest-desc" style="margin-top:8px;">Intimate lotus-adorned mandaps, traditional percussion ensembles, and lush emerald waterfront sanctuaries for poetic celebrations.</p>
+            </div>
+            <div class="dest-meta">
+              <div><strong>Venues:</strong> Backwater Luxury Resorts & Coastal Heritage Estates</div>
+              <div><strong>Stay:</strong> 60–180 private pool villas & waterfront suites</div>
+              <div><strong>Budget:</strong> ₹15 Lakh – ₹85 Lakh+ (Illustrative)</div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-outline btn-sm"
+                data-dest-explore
+                data-dest-name="Kerala"
+                data-dest-desc="Intimate lotus-adorned mandaps, traditional percussion ensembles, and lush emerald waterfront sanctuaries for poetic celebrations."
+                data-dest-venues="Backwater Luxury Resorts & Coastal Heritage Estates"
+                data-dest-stay="60–180 private pool villas & waterfront suites"
+                data-dest-budget="₹15 Lakh – ₹85 Lakh+ (Illustrative)">
+                Explore Destination
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="dest-card">
+          <div class="dest-media">
+            <img src="assets/images/destination-udaipur.jpg" alt="Rishikesh Luxury Destination Wedding" loading="lazy">
+          </div>
+          <div class="dest-body">
+            <div>
+              <div style="font-family:var(--font-ui);font-size:0.62rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;">Sacred Himalayan Serenity</div>
+              <h3 class="dest-location">Rishikesh</h3>
+              <p class="dest-desc" style="margin-top:8px;">Soulful Vedic ceremonies overlooking the Ganges and misty Himalayan foothills with refined organic floral artistry.</p>
+            </div>
+            <div class="dest-meta">
+              <div><strong>Venues:</strong> Riverside Luxury Retreats & Mountain Wellness Estates</div>
+              <div><strong>Stay:</strong> 50–150 river-view suites & boutique cottages</div>
+              <div><strong>Budget:</strong> ₹12 Lakh – ₹65 Lakh+ (Illustrative)</div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-outline btn-sm"
+                data-dest-explore
+                data-dest-name="Rishikesh"
+                data-dest-desc="Soulful Vedic ceremonies overlooking the Ganges and misty Himalayan foothills with refined organic floral artistry."
+                data-dest-venues="Riverside Luxury Retreats & Mountain Wellness Estates"
+                data-dest-stay="50–150 river-view suites & boutique cottages"
+                data-dest-budget="₹12 Lakh – ₹65 Lakh+ (Illustrative)">
+                Explore Destination
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="dest-card">
+          <div class="dest-media">
+            <img src="assets/images/dining-luxury.jpg" alt="Jim Corbett Luxury Destination Wedding" loading="lazy">
+          </div>
+          <div class="dest-body">
+            <div>
+              <div style="font-family:var(--font-ui);font-size:0.62rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;">Wilderness Luxury Retreats</div>
+              <h3 class="dest-location">Jim Corbett</h3>
+              <p class="dest-desc" style="margin-top:8px;">Starlit forest lawns, bonfire Sangeet evenings, and intimate luxury resorts framed by lush Himalayan foothills.</p>
+            </div>
+            <div class="dest-meta">
+              <div><strong>Venues:</strong> Riverside Jungle Resorts & Private Estate Lawns</div>
+              <div><strong>Stay:</strong> 70–220 luxury cottages & forest-view suites</div>
+              <div><strong>Budget:</strong> ₹12 Lakh – ₹60 Lakh+ (Illustrative)</div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-outline btn-sm"
+                data-dest-explore
+                data-dest-name="Jim Corbett"
+                data-dest-desc="Starlit forest lawns, bonfire Sangeet evenings, and intimate luxury resorts framed by lush Himalayan foothills."
+                data-dest-venues="Riverside Jungle Resorts & Private Estate Lawns"
+                data-dest-stay="70–220 luxury cottages & forest-view suites"
+                data-dest-budget="₹12 Lakh – ₹60 Lakh+ (Illustrative)">
+                Explore Destination
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="dest-card">
+          <div class="dest-media">
+            <img src="assets/images/decor-floral.jpg" alt="Agra Luxury Destination Wedding" loading="lazy">
+          </div>
+          <div class="dest-body">
+            <div>
+              <div style="font-family:var(--font-ui);font-size:0.62rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;">Timeless Mughal Romance</div>
+              <h3 class="dest-location">Agra</h3>
+              <p class="dest-desc" style="margin-top:8px;">Celebrate amidst architectural grandeur inspired by eternal love, with Mughal garden banquets and candlelit marble courtyards.</p>
+            </div>
+            <div class="dest-meta">
+              <div><strong>Venues:</strong> Five-Star Mughal-Style Palaces & Heritage Gardens</div>
+              <div><strong>Stay:</strong> 100–280 luxury suites with monument-view terraces</div>
+              <div><strong>Budget:</strong> ₹16 Lakh – ₹95 Lakh+ (Illustrative)</div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-outline btn-sm"
+                data-dest-explore
+                data-dest-name="Agra"
+                data-dest-desc="Celebrate amidst architectural grandeur inspired by eternal love, with Mughal garden banquets and candlelit marble courtyards."
+                data-dest-venues="Five-Star Mughal-Style Palaces & Heritage Gardens"
+                data-dest-stay="100–280 luxury suites with monument-view terraces"
+                data-dest-budget="₹16 Lakh – ₹95 Lakh+ (Illustrative)">
+                Explore Destination
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="gold-divider"></div>
+  <section class="section-pad section-elevated" id="contact">
+    <div class="container">
+      <div class="section-header centered reveal-up">
+        <span class="eyebrow">Begin Your Journey</span>
+        <h2 class="display-title">Private Consultation &amp; Booking</h2>
+        <p class="editorial-subtitle" style="margin-top:12px;">
+          Share your celebration dates and vision—our concierge prepares a tailored creative dossier.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <span class="demo-badge" style="margin-bottom:16px;">Demo Mode Inquiry Form</span>
+          <h3 class="display-title" style="font-size:1.8rem;margin-bottom:10px;">Speak With Our Atelier</h3>
+          <p style="font-size:0.88rem;color:var(--ivory-muted);">
+            Because this website runs without a configured backend database, form submissions generate an instant demo booking summary stored locally in your browser, with one-click WhatsApp and Email handoff.
+          </p>
+
+          <div class="contact-detail-list">
+            <div class="contact-detail-item">
+              <i data-lucide="map-pin"></i>
+              <div>
+                <div style="font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);">Atelier Hubs (Demo)</div>
+                <div style="font-size:0.88rem;color:var(--ivory-muted);">Jaipur · Udaipur · Mumbai · New Delhi</div>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <i data-lucide="phone"></i>
+              <div>
+                <div style="font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);">Concierge Line (Demo)</div>
+                <div style="font-size:0.88rem;color:var(--ivory-muted);">+91 90000 00000</div>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <i data-lucide="mail"></i>
+              <div>
+                <div style="font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);">Private Desk</div>
+                <div style="font-size:0.88rem;color:var(--ivory-muted);">concierge@royaldreams.example</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="https://wa.me/919000000000?text=Namaste%20Royal%20Dreams!%20I%20would%20like%20to%20book%20a%20wedding%20consultation." target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">WhatsApp Inquiry</a>
+            <a href="mailto:concierge@royaldreams.example?subject=Luxury%20Wedding%20Consultation" class="btn btn-outline btn-sm">Email Concierge</a>
+          </div>
+        </div>
+
+        <form class="contact-form-card" id="bookingForm" novalidate>
+          <div class="calc-grid">
+            <div class="field-group">
+              <label class="field-label" for="contactName">Full Name *</label>
+              <input type="text" class="field-input" id="contactName" placeholder="e.g. Aarav & Meera" required>
+              <span class="field-error" id="errName"></span>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="contactPhone">Phone Number *</label>
+              <input type="tel" class="field-input" id="contactPhone" placeholder="+91 98XXX XXXXX" required>
+              <span class="field-error" id="errPhone"></span>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="contactEmail">Email Address *</label>
+              <input type="email" class="field-input" id="contactEmail" placeholder="you@example.com" required>
+              <span class="field-error" id="errEmail"></span>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="contactDate">Preferred Wedding Date</label>
+              <input type="date" class="field-input" id="contactDate">
+              <span class="field-error"></span>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="contactLocation">Wedding Location *</label>
+              <input type="text" class="field-input" id="contactLocation" placeholder="Jaipur, Udaipur, Goa..." required>
+              <span class="field-error" id="errLocation"></span>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="contactGuests">Estimated Guest Count</label>
+              <input type="number" class="field-input" id="contactGuests" min="20" max="3000" placeholder="250">
+              <span class="field-error"></span>
+            </div>
+
+            <div class="field-group full">
+              <label class="field-label" for="contactBudget">Illustrative Budget Range</label>
+              <select class="field-select" id="contactBudget">
+                <option value="₹2–5 Lakh">₹2–5 Lakh</option>
+                <option value="₹5–10 Lakh">₹5–10 Lakh</option>
+                <option value="₹10–20 Lakh">₹10–20 Lakh</option>
+                <option value="₹20–50 Lakh" selected>₹20–50 Lakh</option>
+                <option value="₹50 Lakh+">₹50 Lakh+</option>
+              </select>
+            </div>
+
+            <div class="field-group full">
+              <label class="field-label">Wedding Services</label>
+              <div class="checkbox-grid">
+                <label class="check-pill"><input type="checkbox" name="services" value="Royal Wedding Planning"> <span>Royal Wedding Planning</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Destination Wedding"> <span>Destination Wedding</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Venue Selection"> <span>Venue Selection</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Floral Decoration"> <span>Floral Decoration</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Photography & Cinema"> <span>Photography & Cinema</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Bridal Styling"> <span>Bridal Styling</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Catering & Hospitality"> <span>Catering & Hospitality</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Mehndi & Haldi"> <span>Mehndi & Haldi</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Sangeet & Entertainment"> <span>Sangeet & Entertainment</span></label>
+              </div>
+            </div>
+
+            <div class="field-group full">
+              <label class="field-label" for="contactNotes">Additional Requirements</label>
+              <textarea class="field-textarea" id="contactNotes" rows="4" placeholder="Tell us about your ceremony traditions, venue preferences, or floral vision..."></textarea>
+            </div>
+
+            <div class="field-group full">
+              <button type="submit" class="btn btn-gold magnetic" style="width:100%;">Submit Inquiry (Demo Mode)</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="nav-logo" style="margin-bottom:18px;">
+            <span class="nav-logo-mark">RD</span>
+            <span class="nav-logo-text">
+              <span class="nav-logo-title">ROYAL DREAMS</span>
+              <span class="nav-logo-sub">Wedding Planners</span>
+            </span>
+          </div>
+          <p style="font-size:0.86rem;color:var(--ivory-muted);max-width:340px;margin-bottom:16px;">
+            We turn your dream wedding into a living masterpiece. Bespoke royal Indian celebrations, palace buyouts, and editorial floral architecture crafted with international precision.
+          </p>
+          <span class="demo-badge">Luxury Brand Showcase · Demo Edition</span>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Atelier</a></li>
+            <li><a href="gallery.html">Wedding Gallery</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="planner.html">Budget Calculator</a></li>
+            <li><a href="team.html">Creative Team</a></li>
+            <li><a href="admin.html">Admin Demo Console</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Signature Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Royal Wedding Planning</a></li>
+            <li><a href="services.html">Destination Weddings</a></li>
+            <li><a href="services.html">Couture Mandap Decor</a></li>
+            <li><a href="services.html">Cinematic Wedding Films</a></li>
+            <li><a href="packages.html">Wedding Packages</a></li>
+            <li><a href="contact.html">Private Consultation</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Atelier Concierge</h4>
+          <p style="font-size:0.84rem;color:var(--ivory-muted);margin-bottom:8px;">
+            Jaipur · Udaipur · Mumbai · New Delhi (Demo Studio Locations)
+          </p>
+          <p style="font-size:0.84rem;color:var(--gold);margin-bottom:14px;">
+            concierge@royaldreams.example · +91 90000 00000
+          </p>
+          <p style="font-size:0.78rem;color:var(--ivory-subtle);">Subscribe to our seasonal editorial lookbook (Demo UI):</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email address" aria-label="Email for newsletter" required>
+            <button type="submit" class="btn btn-gold btn-sm">Join</button>
+          </form>
+          <div class="footer-socials">
+            <a href="contact.html" class="icon-square-btn" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="contact.html" class="icon-square-btn" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+            <a href="contact.html" class="icon-square-btn" aria-label="Mail"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Royal Dreams Wedding Planners. All Rights Reserved.</div>
+        <div class="footer-legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp & Back-to-Top -->
+  <div class="floating-stack">
+    <a href="https://wa.me/919000000000?text=Namaste%20Royal%20Dreams!%20I%20would%20like%20to%20plan%20a%20luxury%20wedding." target="_blank" rel="noopener noreferrer" class="float-btn whatsapp" aria-label="WhatsApp Concierge" title="WhatsApp Concierge">
+      <i data-lucide="message-circle"></i>
+    </a>
+    <button type="button" class="float-btn back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+      <i data-lucide="arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- Destination / Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="detailModalClose" aria-label="Close modal"><i data-lucide="x"></i></button>
+      <div class="eyebrow" id="detailModalSub" style="margin-bottom:10px;">Destination Dossier</div>
+      <h3 class="display-title" id="detailModalTitle" style="font-size:1.9rem;margin-bottom:14px;"></h3>
+      <div id="detailModalBody"></div>
+      <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-gold" id="detailModalCta">Plan This Destination</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Booking Summary Modal -->
+  <div class="modal-backdrop" id="bookingSummaryModal" role="dialog" aria-modal="true" aria-label="Booking Summary">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="bookingSummaryClose" aria-label="Close summary"><i data-lucide="x"></i></button>
+      <div class="eyebrow" style="margin-bottom:10px;">Consultation Request Prepared</div>
+      <h3 class="display-title" style="font-size:1.8rem;margin-bottom:14px;">Your Royal Wedding Brief</h3>
+      <div id="bookingSummaryContent"></div>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;">
+        <a id="bookingSummaryWaLink" href="https://wa.me/919000000000" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Send via WhatsApp</a>
+        <a href="mailto:concierge@royaldreams.example?subject=Royal%20Dreams%20Wedding%20Consultation" class="btn btn-outline">Send via Email</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="royalToast" role="status" aria-live="polite"></div>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <script src="js/main.js"></script>
+  <script src="js/scroll-animations.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

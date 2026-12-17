@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Budget Calculator | ROYAL DREAMS WEDDING PLANNERS</title>
+  <meta name="description" content="Royal Dreams Wedding Planners — Ultra-luxury Indian wedding planning, couture floral mandaps, and destination celebrations across Jaipur, Udaipur, Goa, and beyond.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/monogram.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  
+  
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="custom-cursor-dot" id="cursorDot"></div>
+  <div class="custom-cursor-ring" id="cursorRing"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="nav-logo" aria-label="Royal Dreams Wedding Planners Home">
+        <span class="nav-logo-mark">RD</span>
+        <span class="nav-logo-text">
+          <span class="nav-logo-title">ROYAL DREAMS</span>
+          <span class="nav-logo-sub">Wedding Planners</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="index.html#storytelling" class="nav-link">Experiences</a>
+          <a href="gallery.html" class="nav-link">Gallery</a>
+          <a href="destinations.html" class="nav-link">Destinations</a>
+          <a href="packages.html" class="nav-link">Packages</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-gold nav-cta magnetic">Plan Your Wedding</a>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="index.html#storytelling">Experiences</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="packages.html">Packages</a>
+      <a href="contact.html">Contact</a>
+      <a href="planner.html" style="color:var(--gold);font-size:1.15rem;margin-top:8px;">Budget Calculator</a>
+      <a href="contact.html" class="btn btn-gold" style="margin-top:12px;">Book Consultation</a>
+  </div>
+
+  <main>
+    
+  <section class="page-banner">
+    <img src="assets/images/dining-luxury.jpg" alt="Wedding Budget Calculator" class="page-banner-bg">
+    <div class="hero-overlay"></div>
+    <div class="container page-banner-inner">
+      <span class="eyebrow" style="justify-content:center;">Interactive Studio</span>
+      <h1 class="display-title">Wedding Budget Calculator</h1>
+      <p class="editorial-subtitle" style="margin-top:14px;">Estimate illustrative wedding expenses across nine planning categories.</p>
+    </div>
+  </section>
+
+  <section class="section-pad section-dark" id="planner">
+    <div class="container">
+      <div class="section-header centered reveal-up">
+        <span class="eyebrow">Interactive Planning Studio</span>
+        <h2 class="display-title">Wedding Budget Calculator</h2>
+        <p class="editorial-subtitle" style="margin-top:12px;">
+          Model your celebration scale and preview an illustrative expense allocation across nine categories.
+        </p>
+      </div>
+
+      <div class="calc-layout">
+        <form class="calc-panel" id="budgetCalcForm" onsubmit="return false;">
+          <div style="margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+            <span style="font-family:var(--font-ui);font-size:0.66rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);">Quick Budget Categories</span>
+            <span class="demo-badge">Illustrative Planner</span>
+          </div>
+          <div class="calc-presets">
+            <button type="button" class="preset-btn" data-band="₹2–5 Lakh">₹2–5 Lakh</button>
+            <button type="button" class="preset-btn" data-band="₹5–10 Lakh">₹5–10 Lakh</button>
+            <button type="button" class="preset-btn" data-band="₹10–20 Lakh">₹10–20 Lakh</button>
+            <button type="button" class="preset-btn is-active" data-band="₹20–50 Lakh">₹20–50 Lakh</button>
+            <button type="button" class="preset-btn" data-band="₹50 Lakh+">₹50 Lakh+</button>
+          </div>
+
+          <div class="calc-grid">
+            <div class="field-group">
+              <label class="field-label" for="calcLocation">Wedding Location</label>
+              <select class="field-select" id="calcLocation">
+                <option value="Jaipur" selected>Jaipur</option>
+                <option value="Udaipur">Udaipur</option>
+                <option value="Jodhpur">Jodhpur</option>
+                <option value="Goa">Goa</option>
+                <option value="Kerala">Kerala</option>
+                <option value="Rishikesh">Rishikesh</option>
+                <option value="Jim Corbett">Jim Corbett</option>
+                <option value="Agra">Agra</option>
+                <option value="Home City / Custom">Home City / Custom</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calcDate">Wedding Date</label>
+              <input type="date" class="field-input" id="calcDate">
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calcGuests">Number of Guests <strong id="calcGuestsVal">220 Guests</strong></label>
+              <input type="range" class="field-range" id="calcGuests" min="50" max="800" step="10" value="220">
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calcFunctions">Number of Functions <strong id="calcFunctionsVal">3 Functions</strong></label>
+              <input type="range" class="field-range" id="calcFunctions" min="1" max="6" step="1" value="3">
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calcStyle">Wedding Style</label>
+              <select class="field-select" id="calcStyle">
+                <option value="intimate">Intimate Luxury</option>
+                <option value="classic">Classic Editorial</option>
+                <option value="royal" selected>Royal Heritage</option>
+                <option value="grand">Grand Palace Extravaganza</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calcVenue">Venue Preference</label>
+              <select class="field-select" id="calcVenue">
+                <option value="boutique">Boutique Resort / Estate</option>
+                <option value="heritage" selected>Heritage Hotel / Fort Courtyard</option>
+                <option value="palace">Five-Star Royal Palace Buyout</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calcDecor">Decoration Preference</label>
+              <select class="field-select" id="calcDecor">
+                <option value="elegant">Minimal Floral Elegance</option>
+                <option value="bespoke" selected>Bespoke Floral &amp; Chandeliers</option>
+                <option value="couture">Couture Architectural Sets</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calcPhoto">Photography &amp; Cinema</label>
+              <select class="field-select" id="calcPhoto">
+                <option value="essential">Essential Documentary</option>
+                <option value="editorial" selected>Editorial Fine-Art Photo + Film</option>
+                <option value="cinema">Multi-Crew Cinema &amp; Aerial</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calcCatering">Catering Experience</label>
+              <select class="field-select" id="calcCatering">
+                <option value="curated">Curated Traditional Menu</option>
+                <option value="royal" selected>Royal Multi-Cuisine &amp; Live Stations</option>
+                <option value="gourmet">Bespoke Gourmet &amp; Mixology Atelier</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calcEntertainment">Entertainment &amp; Sangeet</label>
+              <select class="field-select" id="calcEntertainment">
+                <option value="acoustic">Classical &amp; Acoustic Ensembles</option>
+                <option value="sangeet" selected>Live Sufi Band, DJ &amp; Lighting</option>
+                <option value="celebrity">Celebrity Artist &amp; Concert Production</option>
+              </select>
+            </div>
+          </div>
+        </form>
+
+        <aside class="calc-summary">
+          <div class="calc-total-box">
+            <div class="calc-total-label">Illustrative Total Estimate</div>
+            <div class="calc-total-value" id="calcTotalDisplay">₹0</div>
+            <div class="calc-tier-note" id="calcBandDisplay">Illustrative Category: ₹20–50 Lakh</div>
+          </div>
+
+          <div class="breakdown-list" id="calcBreakdownList"></div>
+
+          <div class="calc-actions">
+            <button type="button" class="btn btn-gold btn-sm" id="calcQuoteBtn">Request a Custom Quote</button>
+            <button type="button" class="btn btn-outline btn-sm" id="calcDownloadBtn">Download Estimate</button>
+            <button type="button" class="btn btn-outline btn-sm" id="calcResetBtn">Reset</button>
+          </div>
+
+          <p class="calc-disclaimer">
+            All figures are illustrative estimates generated for early planning guidance only. Final investment varies by venue dates, peak seasonality, floral imports, and custom hospitality requirements.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="gold-divider"></div>
+  <section class="section-pad section-elevated" id="contact">
+    <div class="container">
+      <div class="section-header centered reveal-up">
+        <span class="eyebrow">Begin Your Journey</span>
+        <h2 class="display-title">Private Consultation &amp; Booking</h2>
+        <p class="editorial-subtitle" style="margin-top:12px;">
+          Share your celebration dates and vision—our concierge prepares a tailored creative dossier.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <span class="demo-badge" style="margin-bottom:16px;">Demo Mode Inquiry Form</span>
+          <h3 class="display-title" style="font-size:1.8rem;margin-bottom:10px;">Speak With Our Atelier</h3>
+          <p style="font-size:0.88rem;color:var(--ivory-muted);">
+            Because this website runs without a configured backend database, form submissions generate an instant demo booking summary stored locally in your browser, with one-click WhatsApp and Email handoff.
+          </p>
+
+          <div class="contact-detail-list">
+            <div class="contact-detail-item">
+              <i data-lucide="map-pin"></i>
+              <div>
+                <div style="font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);">Atelier Hubs (Demo)</div>
+                <div style="font-size:0.88rem;color:var(--ivory-muted);">Jaipur · Udaipur · Mumbai · New Delhi</div>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <i data-lucide="phone"></i>
+              <div>
+                <div style="font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);">Concierge Line (Demo)</div>
+                <div style="font-size:0.88rem;color:var(--ivory-muted);">+91 90000 00000</div>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <i data-lucide="mail"></i>
+              <div>
+                <div style="font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);">Private Desk</div>
+                <div style="font-size:0.88rem;color:var(--ivory-muted);">concierge@royaldreams.example</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="https://wa.me/919000000000?text=Namaste%20Royal%20Dreams!%20I%20would%20like%20to%20book%20a%20wedding%20consultation." target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">WhatsApp Inquiry</a>
+            <a href="mailto:concierge@royaldreams.example?subject=Luxury%20Wedding%20Consultation" class="btn btn-outline btn-sm">Email Concierge</a>
+          </div>
+        </div>
+
+        <form class="contact-form-card" id="bookingForm" novalidate>
+          <div class="calc-grid">
+            <div class="field-group">
+              <label class="field-label" for="contactName">Full Name *</label>
+              <input type="text" class="field-input" id="contactName" placeholder="e.g. Aarav & Meera" required>
+              <span class="field-error" id="errName"></span>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="contactPhone">Phone Number *</label>
+              <input type="tel" class="field-input" id="contactPhone" placeholder="+91 98XXX XXXXX" required>
+              <span class="field-error" id="errPhone"></span>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="contactEmail">Email Address *</label>
+              <input type="email" class="field-input" id="contactEmail" placeholder="you@example.com" required>
+              <span class="field-error" id="errEmail"></span>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="contactDate">Preferred Wedding Date</label>
+              <input type="date" class="field-input" id="contactDate">
+              <span class="field-error"></span>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="contactLocation">Wedding Location *</label>
+              <input type="text" class="field-input" id="contactLocation" placeholder="Jaipur, Udaipur, Goa..." required>
+              <span class="field-error" id="errLocation"></span>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="contactGuests">Estimated Guest Count</label>
+              <input type="number" class="field-input" id="contactGuests" min="20" max="3000" placeholder="250">
+              <span class="field-error"></span>
+            </div>
+
+            <div class="field-group full">
+              <label class="field-label" for="contactBudget">Illustrative Budget Range</label>
+              <select class="field-select" id="contactBudget">
+                <option value="₹2–5 Lakh">₹2–5 Lakh</option>
+                <option value="₹5–10 Lakh">₹5–10 Lakh</option>
+                <option value="₹10–20 Lakh">₹10–20 Lakh</option>
+                <option value="₹20–50 Lakh" selected>₹20–50 Lakh</option>
+                <option value="₹50 Lakh+">₹50 Lakh+</option>
+              </select>
+            </div>
+
+            <div class="field-group full">
+              <label class="field-label">Wedding Services</label>
+              <div class="checkbox-grid">
+                <label class="check-pill"><input type="checkbox" name="services" value="Royal Wedding Planning"> <span>Royal Wedding Planning</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Destination Wedding"> <span>Destination Wedding</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Venue Selection"> <span>Venue Selection</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Floral Decoration"> <span>Floral Decoration</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Photography & Cinema"> <span>Photography & Cinema</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Bridal Styling"> <span>Bridal Styling</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Catering & Hospitality"> <span>Catering & Hospitality</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Mehndi & Haldi"> <span>Mehndi & Haldi</span></label>
+              <label class="check-pill"><input type="checkbox" name="services" value="Sangeet & Entertainment"> <span>Sangeet & Entertainment</span></label>
+              </div>
+            </div>
+
+            <div class="field-group full">
+              <label class="field-label" for="contactNotes">Additional Requirements</label>
+              <textarea class="field-textarea" id="contactNotes" rows="4" placeholder="Tell us about your ceremony traditions, venue preferences, or floral vision..."></textarea>
+            </div>
+
+            <div class="field-group full">
+              <button type="submit" class="btn btn-gold magnetic" style="width:100%;">Submit Inquiry (Demo Mode)</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="nav-logo" style="margin-bottom:18px;">
+            <span class="nav-logo-mark">RD</span>
+            <span class="nav-logo-text">
+              <span class="nav-logo-title">ROYAL DREAMS</span>
+              <span class="nav-logo-sub">Wedding Planners</span>
+            </span>
+          </div>
+          <p style="font-size:0.86rem;color:var(--ivory-muted);max-width:340px;margin-bottom:16px;">
+            We turn your dream wedding into a living masterpiece. Bespoke royal Indian celebrations, palace buyouts, and editorial floral architecture crafted with international precision.
+          </p>
+          <span class="demo-badge">Luxury Brand Showcase · Demo Edition</span>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Atelier</a></li>
+            <li><a href="gallery.html">Wedding Gallery</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="planner.html">Budget Calculator</a></li>
+            <li><a href="team.html">Creative Team</a></li>
+            <li><a href="admin.html">Admin Demo Console</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Signature Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Royal Wedding Planning</a></li>
+            <li><a href="services.html">Destination Weddings</a></li>
+            <li><a href="services.html">Couture Mandap Decor</a></li>
+            <li><a href="services.html">Cinematic Wedding Films</a></li>
+            <li><a href="packages.html">Wedding Packages</a></li>
+            <li><a href="contact.html">Private Consultation</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Atelier Concierge</h4>
+          <p style="font-size:0.84rem;color:var(--ivory-muted);margin-bottom:8px;">
+            Jaipur · Udaipur · Mumbai · New Delhi (Demo Studio Locations)
+          </p>
+          <p style="font-size:0.84rem;color:var(--gold);margin-bottom:14px;">
+            concierge@royaldreams.example · +91 90000 00000
+          </p>
+          <p style="font-size:0.78rem;color:var(--ivory-subtle);">Subscribe to our seasonal editorial lookbook (Demo UI):</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email address" aria-label="Email for newsletter" required>
+            <button type="submit" class="btn btn-gold btn-sm">Join</button>
+          </form>
+          <div class="footer-socials">
+            <a href="contact.html" class="icon-square-btn" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="contact.html" class="icon-square-btn" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+            <a href="contact.html" class="icon-square-btn" aria-label="Mail"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Royal Dreams Wedding Planners. All Rights Reserved.</div>
+        <div class="footer-legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp & Back-to-Top -->
+  <div class="floating-stack">
+    <a href="https://wa.me/919000000000?text=Namaste%20Royal%20Dreams!%20I%20would%20like%20to%20plan%20a%20luxury%20wedding." target="_blank" rel="noopener noreferrer" class="float-btn whatsapp" aria-label="WhatsApp Concierge" title="WhatsApp Concierge">
+      <i data-lucide="message-circle"></i>
+    </a>
+    <button type="button" class="float-btn back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+      <i data-lucide="arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- Destination / Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="detailModalClose" aria-label="Close modal"><i data-lucide="x"></i></button>
+      <div class="eyebrow" id="detailModalSub" style="margin-bottom:10px;">Destination Dossier</div>
+      <h3 class="display-title" id="detailModalTitle" style="font-size:1.9rem;margin-bottom:14px;"></h3>
+      <div id="detailModalBody"></div>
+      <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-gold" id="detailModalCta">Plan This Destination</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Booking Summary Modal -->
+  <div class="modal-backdrop" id="bookingSummaryModal" role="dialog" aria-modal="true" aria-label="Booking Summary">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="bookingSummaryClose" aria-label="Close summary"><i data-lucide="x"></i></button>
+      <div class="eyebrow" style="margin-bottom:10px;">Consultation Request Prepared</div>
+      <h3 class="display-title" style="font-size:1.8rem;margin-bottom:14px;">Your Royal Wedding Brief</h3>
+      <div id="bookingSummaryContent"></div>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;">
+        <a id="bookingSummaryWaLink" href="https://wa.me/919000000000" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Send via WhatsApp</a>
+        <a href="mailto:concierge@royaldreams.example?subject=Royal%20Dreams%20Wedding%20Consultation" class="btn btn-outline">Send via Email</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="royalToast" role="status" aria-live="polite"></div>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <script src="js/main.js"></script>
+  <script src="js/scroll-animations.js"></script>
+  <script src="js/planner.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

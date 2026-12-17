@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Wedding Gallery | ROYAL DREAMS WEDDING PLANNERS</title>
+  <meta name="description" content="Royal Dreams Wedding Planners — Ultra-luxury Indian wedding planning, couture floral mandaps, and destination celebrations across Jaipur, Udaipur, Goa, and beyond.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/monogram.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  
+  
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="custom-cursor-dot" id="cursorDot"></div>
+  <div class="custom-cursor-ring" id="cursorRing"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="nav-logo" aria-label="Royal Dreams Wedding Planners Home">
+        <span class="nav-logo-mark">RD</span>
+        <span class="nav-logo-text">
+          <span class="nav-logo-title">ROYAL DREAMS</span>
+          <span class="nav-logo-sub">Wedding Planners</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="index.html#storytelling" class="nav-link">Experiences</a>
+          <a href="gallery.html" class="nav-link is-active">Gallery</a>
+          <a href="destinations.html" class="nav-link">Destinations</a>
+          <a href="packages.html" class="nav-link">Packages</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-gold nav-cta magnetic">Plan Your Wedding</a>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="index.html#storytelling">Experiences</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="packages.html">Packages</a>
+      <a href="contact.html">Contact</a>
+      <a href="planner.html" style="color:var(--gold);font-size:1.15rem;margin-top:8px;">Budget Calculator</a>
+      <a href="contact.html" class="btn btn-gold" style="margin-top:12px;">Book Consultation</a>
+  </div>
+
+  <main>
+    
+  <section class="page-banner">
+    <img src="assets/images/celebration-grand.jpg" alt="Editorial Wedding Gallery" class="page-banner-bg">
+    <div class="hero-overlay"></div>
+    <div class="container page-banner-inner">
+      <span class="eyebrow" style="justify-content:center;">Curated Portfolio</span>
+      <h1 class="display-title">Editorial Wedding Gallery</h1>
+      <p class="editorial-subtitle" style="margin-top:14px;">Filter by ceremony, destination, and couture floral mandap designs.</p>
+    </div>
+  </section>
+
+  <section class="section-pad section-dark" id="gallery">
+    <div class="container">
+      <div class="section-header centered reveal-up">
+        <span class="eyebrow">Curated Portfolio</span>
+        <h2 class="display-title">Luxury Wedding Gallery</h2>
+        <p class="editorial-subtitle" style="margin-top:12px;">
+          Explore royal ceremonies, floral mandaps, and destination celebrations across India.
+        </p>
+      </div>
+
+      <div class="gallery-filters" role="group" aria-label="Gallery Categories">
+        <button type="button" class="filter-btn is-active" data-filter="all">All Weddings</button>
+        <button type="button" class="filter-btn" data-filter="Royal Weddings">Royal Weddings</button>
+        <button type="button" class="filter-btn" data-filter="Destination Weddings">Destination Weddings</button>
+        <button type="button" class="filter-btn" data-filter="Haldi">Haldi</button>
+        <button type="button" class="filter-btn" data-filter="Mehndi">Mehndi</button>
+        <button type="button" class="filter-btn" data-filter="Sangeet">Sangeet</button>
+        <button type="button" class="filter-btn" data-filter="Wedding Ceremony">Wedding Ceremony</button>
+        <button type="button" class="filter-btn" data-filter="Reception">Reception</button>
+        <button type="button" class="filter-btn" data-filter="Bridal Portraits">Bridal Portraits</button>
+        <button type="button" class="filter-btn" data-filter="Mandap Decoration">Mandap Decoration</button>
+      </div>
+
+      <div class="gallery-masonry" id="galleryGrid">
+        
+        <figure class="gallery-item" data-category="Royal Weddings,Mandap Decoration,Wedding Ceremony" data-label="Mandap Decoration" data-title="Twilight Orchid & Ivory Silk Mandap">
+          <img src="assets/images/hero-mandap.jpg" alt="Twilight Orchid & Ivory Silk Mandap" loading="lazy">
+          <figcaption class="gallery-item-overlay">
+            <span class="gallery-item-cat">Mandap Decoration</span>
+            <h3 class="gallery-item-title">Twilight Orchid & Ivory Silk Mandap</h3>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="Royal Weddings,Reception,Mandap Decoration" data-label="Royal Weddings" data-title="Grand Palace Hall Floral Archways">
+          <img src="assets/images/decor-floral.jpg" alt="Grand Palace Hall Floral Archways" loading="lazy">
+          <figcaption class="gallery-item-overlay">
+            <span class="gallery-item-cat">Royal Weddings</span>
+            <h3 class="gallery-item-title">Grand Palace Hall Floral Archways</h3>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="Royal Weddings,Destination Weddings,Reception" data-label="Reception" data-title="Heritage Palace Fireworks Gala">
+          <img src="assets/images/celebration-grand.jpg" alt="Heritage Palace Fireworks Gala" loading="lazy">
+          <figcaption class="gallery-item-overlay">
+            <span class="gallery-item-cat">Reception</span>
+            <h3 class="gallery-item-title">Heritage Palace Fireworks Gala</h3>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="Destination Weddings,Wedding Ceremony,Mandap Decoration" data-label="Destination Weddings" data-title="Udaipur Lakeside Marble Mandap">
+          <img src="assets/images/destination-udaipur.jpg" alt="Udaipur Lakeside Marble Mandap" loading="lazy">
+          <figcaption class="gallery-item-overlay">
+            <span class="gallery-item-cat">Destination Weddings</span>
+            <h3 class="gallery-item-title">Udaipur Lakeside Marble Mandap</h3>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="Haldi,Mehndi,Bridal Portraits" data-label="Haldi & Mehndi" data-title="Sunlit Marigold & Brass Urli Courtyard">
+          <img src="assets/images/haldi-mehndi.jpg" alt="Sunlit Marigold & Brass Urli Courtyard" loading="lazy">
+          <figcaption class="gallery-item-overlay">
+            <span class="gallery-item-cat">Haldi & Mehndi</span>
+            <h3 class="gallery-item-title">Sunlit Marigold & Brass Urli Courtyard</h3>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="Reception,Royal Weddings" data-label="Royal Dining" data-title="Candlelit Champagne Gold Banquet">
+          <img src="assets/images/dining-luxury.jpg" alt="Candlelit Champagne Gold Banquet" loading="lazy">
+          <figcaption class="gallery-item-overlay">
+            <span class="gallery-item-cat">Royal Dining</span>
+            <h3 class="gallery-item-title">Candlelit Champagne Gold Banquet</h3>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="Destination Weddings,Wedding Ceremony,Bridal Portraits" data-label="Destination Weddings" data-title="Goa Golden Hour Beachfront Mandap">
+          <img src="assets/images/destination-goa.jpg" alt="Goa Golden Hour Beachfront Mandap" loading="lazy">
+          <figcaption class="gallery-item-overlay">
+            <span class="gallery-item-cat">Destination Weddings</span>
+            <h3 class="gallery-item-title">Goa Golden Hour Beachfront Mandap</h3>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="Sangeet,Reception,Royal Weddings" data-label="Sangeet" data-title="Burgundy Velvet & Mirrored Sangeet Stage">
+          <img src="assets/images/sangeet-stage.jpg" alt="Burgundy Velvet & Mirrored Sangeet Stage" loading="lazy">
+          <figcaption class="gallery-item-overlay">
+            <span class="gallery-item-cat">Sangeet</span>
+            <h3 class="gallery-item-title">Burgundy Velvet & Mirrored Sangeet Stage</h3>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="Bridal Portraits,Wedding Ceremony" data-label="Bridal Portraits" data-title="Chandelier Promenade & Floral Aisle">
+          <img src="assets/images/decor-floral.jpg" alt="Chandelier Promenade & Floral Aisle" loading="lazy">
+          <figcaption class="gallery-item-overlay">
+            <span class="gallery-item-cat">Bridal Portraits</span>
+            <h3 class="gallery-item-title">Chandelier Promenade & Floral Aisle</h3>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="Mehndi,Haldi" data-label="Mehndi" data-title="Pastel Rose Drapes & Artisan Swing Lounge">
+          <img src="assets/images/haldi-mehndi.jpg" alt="Pastel Rose Drapes & Artisan Swing Lounge" loading="lazy">
+          <figcaption class="gallery-item-overlay">
+            <span class="gallery-item-cat">Mehndi</span>
+            <h3 class="gallery-item-title">Pastel Rose Drapes & Artisan Swing Lounge</h3>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- Full-Screen Lightbox -->
+    <div class="lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close lightbox"><i data-lucide="x"></i></button>
+      <button type="button" class="lightbox-prev" id="lightboxPrev" aria-label="Previous photo"><i data-lucide="chevron-left"></i></button>
+      <button type="button" class="lightbox-next" id="lightboxNext" aria-label="Next photo"><i data-lucide="chevron-right"></i></button>
+      <div class="lightbox-inner">
+        <img src="" alt="" class="lightbox-img" id="lightboxImg">
+        <div class="lightbox-meta">
+          <div style="text-align:left;">
+            <div class="eyebrow" id="lightboxCat" style="margin-bottom:4px;"></div>
+            <div id="lightboxTitle" style="font-family:var(--font-display);font-size:1.35rem;color:var(--ivory);"></div>
+          </div>
+          <div id="lightboxCount" style="font-family:var(--font-ui);font-size:0.74rem;letter-spacing:0.22em;color:var(--gold);"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="gold-divider"></div>
+  <section class="section-pad section-elevated" id="films">
+    <div class="container">
+      <div class="section-header centered reveal-up">
+        <span class="eyebrow">Cinematic Showcase</span>
+        <h2 class="display-title">FEEL THE MAGIC.<br>RELIVE THE MOMENTS.</h2>
+        <p class="editorial-subtitle" style="margin-top:12px;">
+          Interactive 2D motion showcase reels with replaceable MP4 hooks and high-resolution editorial photography fallback.
+        </p>
+      </div>
+
+      <div class="film-stage is-playing" id="filmStage">
+        <img src="assets/images/celebration-grand.jpg" alt="Royal Wedding Film Showcase" class="film-visual" id="filmVisual">
+        <div class="film-overlay">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+            <span class="demo-badge">Demo Cinema Reel · 2D Motion Preview</span>
+            <button type="button" class="icon-square-btn" id="filmFullscreenBtn" aria-label="Toggle fullscreen">
+              <i data-lucide="maximize-2"></i>
+            </button>
+          </div>
+
+          <button type="button" class="film-center-play" id="filmPlayToggle" aria-label="Pause showcase reel">
+            <i data-lucide="pause"></i>
+          </button>
+
+          <div class="film-bar">
+            <div>
+              <h3 id="filmTitle" style="font-family:var(--font-display);font-size:1.5rem;color:var(--ivory);">The Jaipur Palace Fireworks Gala</h3>
+              <span id="filmMeta" style="font-family:var(--font-ui);font-size:0.68rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);">Jaipur · Royal Evening Highlight</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="film-thumbs">
+        <button type="button" class="film-thumb is-active" data-film-img="assets/images/celebration-grand.jpg" data-film-title="The Jaipur Palace Fireworks Gala" data-film-meta="Jaipur · Royal Evening Highlight">
+          <img src="assets/images/celebration-grand.jpg" alt="Jaipur Film" loading="lazy">
+          <div class="film-thumb-label"><strong>Jaipur Gala</strong><span>01 · Palace Finale</span></div>
+        </button>
+        <button type="button" class="film-thumb" data-film-img="assets/images/hero-mandap.jpg" data-film-title="Twilight Orchid Mandap Vows" data-film-meta="Rajasthan · Sacred Ceremony">
+          <img src="assets/images/hero-mandap.jpg" alt="Mandap Film" loading="lazy">
+          <div class="film-thumb-label"><strong>Royal Mandap</strong><span>02 · Twilight Pheras</span></div>
+        </button>
+        <button type="button" class="film-thumb" data-film-img="assets/images/destination-udaipur.jpg" data-film-title="Lake Pichola Sunset Symphony" data-film-meta="Udaipur · Lakeside Destination">
+          <img src="assets/images/destination-udaipur.jpg" alt="Udaipur Film" loading="lazy">
+          <div class="film-thumb-label"><strong>Udaipur Lakes</strong><span>03 · Heritage Water</span></div>
+        </button>
+        <button type="button" class="film-thumb" data-film-img="assets/images/sangeet-stage.jpg" data-film-title="Velvet & Gold Sangeet Soirée" data-film-meta="Grand Ballroom · Entertainment">
+          <img src="assets/images/sangeet-stage.jpg" alt="Sangeet Film" loading="lazy">
+          <div class="film-thumb-label"><strong>Sangeet Night</strong><span>04 · Ballroom Gala</span></div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="nav-logo" style="margin-bottom:18px;">
+            <span class="nav-logo-mark">RD</span>
+            <span class="nav-logo-text">
+              <span class="nav-logo-title">ROYAL DREAMS</span>
+              <span class="nav-logo-sub">Wedding Planners</span>
+            </span>
+          </div>
+          <p style="font-size:0.86rem;color:var(--ivory-muted);max-width:340px;margin-bottom:16px;">
+            We turn your dream wedding into a living masterpiece. Bespoke royal Indian celebrations, palace buyouts, and editorial floral architecture crafted with international precision.
+          </p>
+          <span class="demo-badge">Luxury Brand Showcase · Demo Edition</span>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Atelier</a></li>
+            <li><a href="gallery.html">Wedding Gallery</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="planner.html">Budget Calculator</a></li>
+            <li><a href="team.html">Creative Team</a></li>
+            <li><a href="admin.html">Admin Demo Console</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Signature Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Royal Wedding Planning</a></li>
+            <li><a href="services.html">Destination Weddings</a></li>
+            <li><a href="services.html">Couture Mandap Decor</a></li>
+            <li><a href="services.html">Cinematic Wedding Films</a></li>
+            <li><a href="packages.html">Wedding Packages</a></li>
+            <li><a href="contact.html">Private Consultation</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Atelier Concierge</h4>
+          <p style="font-size:0.84rem;color:var(--ivory-muted);margin-bottom:8px;">
+            Jaipur · Udaipur · Mumbai · New Delhi (Demo Studio Locations)
+          </p>
+          <p style="font-size:0.84rem;color:var(--gold);margin-bottom:14px;">
+            concierge@royaldreams.example · +91 90000 00000
+          </p>
+          <p style="font-size:0.78rem;color:var(--ivory-subtle);">Subscribe to our seasonal editorial lookbook (Demo UI):</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email address" aria-label="Email for newsletter" required>
+            <button type="submit" class="btn btn-gold btn-sm">Join</button>
+          </form>
+          <div class="footer-socials">
+            <a href="contact.html" class="icon-square-btn" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="contact.html" class="icon-square-btn" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+            <a href="contact.html" class="icon-square-btn" aria-label="Mail"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Royal Dreams Wedding Planners. All Rights Reserved.</div>
+        <div class="footer-legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp & Back-to-Top -->
+  <div class="floating-stack">
+    <a href="https://wa.me/919000000000?text=Namaste%20Royal%20Dreams!%20I%20would%20like%20to%20plan%20a%20luxury%20wedding." target="_blank" rel="noopener noreferrer" class="float-btn whatsapp" aria-label="WhatsApp Concierge" title="WhatsApp Concierge">
+      <i data-lucide="message-circle"></i>
+    </a>
+    <button type="button" class="float-btn back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+      <i data-lucide="arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- Destination / Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="detailModalClose" aria-label="Close modal"><i data-lucide="x"></i></button>
+      <div class="eyebrow" id="detailModalSub" style="margin-bottom:10px;">Destination Dossier</div>
+      <h3 class="display-title" id="detailModalTitle" style="font-size:1.9rem;margin-bottom:14px;"></h3>
+      <div id="detailModalBody"></div>
+      <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-gold" id="detailModalCta">Plan This Destination</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Booking Summary Modal -->
+  <div class="modal-backdrop" id="bookingSummaryModal" role="dialog" aria-modal="true" aria-label="Booking Summary">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="bookingSummaryClose" aria-label="Close summary"><i data-lucide="x"></i></button>
+      <div class="eyebrow" style="margin-bottom:10px;">Consultation Request Prepared</div>
+      <h3 class="display-title" style="font-size:1.8rem;margin-bottom:14px;">Your Royal Wedding Brief</h3>
+      <div id="bookingSummaryContent"></div>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;">
+        <a id="bookingSummaryWaLink" href="https://wa.me/919000000000" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Send via WhatsApp</a>
+        <a href="mailto:concierge@royaldreams.example?subject=Royal%20Dreams%20Wedding%20Consultation" class="btn btn-outline">Send via Email</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="royalToast" role="status" aria-live="polite"></div>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <script src="js/main.js"></script>
+  <script src="js/scroll-animations.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
